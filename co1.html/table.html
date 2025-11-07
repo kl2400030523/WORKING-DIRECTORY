@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+
+    <title>Table Element Document</title>
+    <style>
+        
+        h1{
+            font-size: 15px;
+            text-align: center;
+        }
+         table tbody
+        {
+           background-color: lavender;
+           text-align: center;
+        }
+        th
+        {
+           background-color: cadetblue;
+        }
+        tfoot td
+        {
+            background-color: lightgreen;
+        }
+        caption{
+            color: darkseagreen;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Marks List</h1>
+    
+    <table border="2" align="center">
+        <thead>
+            <caption> Student Result</caption>
+
+            <tr> 
+                <th rowspan="2">S.ID</th>
+                <th rowspan="2">S.Name</th>
+                <th colspan="3">Marks</th>
+                <th rowspan="2">Total</th>
+                <th rowspan="2">Grade</th>
+            </tr>
+            <tr>
+                <th>Java</th>
+                <th>Fullstack</th>
+                <th>Python</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Dolly</td>
+                <td>100</td>
+                <td>98</td>
+                <td>97</td>
+                <td>295</td>
+                <td>A</td>
+                </tr>
+                <tr>
+                <td>2</td>
+                <td>Rakshi</td>
+                <td>95</td>
+                <td>100</td>
+                <td>95</td>
+                <td>290</td>
+                <td>A</td>
+                </tr>
+                <tr>
+                <td>3</td>
+                <td>Akshay</td>
+                <td>95</td>
+                <td>90</td>
+                <td>95</td>
+                <td>290</td>
+                <td>A</td>
+                </tr>
+                <tr>
+                <td>4</td>
+                <td>Hima</td>
+                <td>90</td>
+                <td>90</td>
+                <td>95</td>
+                <td>275</td>
+                <td>A</td>
+                </tr>
+                <tr>
+                <td>5</td>
+                <td>Wali</td>
+                <td>100</td>
+                <td>95</td>
+                <td>95</td>
+                <td>290</td>
+                <td>A</td>
+                </tr>
+            
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5">Average</td>
+                <td>250</td>
+                <td>-</td>
+            </tr>
+        </tfoot>
+    </table>
+    
+</body>
+</html>

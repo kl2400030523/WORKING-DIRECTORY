@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operators demo</title>
+</head>
+<body>
+    <h1>operators demo</h1>
+    <pre id="demo"></pre>
+    <script>
+        let x=10;
+        let y=20;
+        let result=(x>y)?"hello":'bye';
+        
+        document.getElementById("demo").innerText=`
+        Addition=${x+y};
+        Subtraction=${x-y};
+        Multiplication=${x*y};
+        Division=${x/y};
+        Modulus=${x%y};
+
+        //Assignment Operators Demo: 
+
+        Addition Assignment=${x+=2};
+        Subtarction Assignment=${x-=2};
+        Multiplication Assignment=${x*=2};
+        Division Assignment=${x/=2};
+        Modulus Assignment=${x%=2};
+
+        //Relational Operators Demo:
+
+        Equalence=${x===y};
+        NotEqualence=${x!=y};
+        Greaterthan=${x>y};
+        Lessthan=${x<y};
+        Greaterthan or equal=${x>=y};
+        Lessthan or equal=${x<=y};
+
+        //Logical operators demo:
+
+        logical And=${x<y && x==y}
+        logical or=${x<y || x==y}
+        logical or=${!(x==y)}
+        ternary operator=${result}
+        
+
+     `;
+
+        
+    </script>
+</body>
+</html>

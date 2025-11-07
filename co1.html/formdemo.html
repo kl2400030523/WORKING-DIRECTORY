@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Form Elements Demo</title>
+    <style>
+        *
+        {
+            background-color: lavender;
+            text-align: left;
+        }
+        .buttons
+        {
+            color: cadetblue;
+        }
+        #b1
+        {
+            background-color: beige;
+        }
+        #b2
+        {
+            background-color: darkseagreen;
+        }
+        #b3
+        {
+            background-color: khaki;
+        }
+        #b1:hover
+        {
+            cursor: pointer;
+            background-color: lightcoral;
+        }
+        nav
+        {
+            background-color: indianred;
+        }
+        nav a 
+        {
+            text-decoration: none;
+            display: inline-flex;
+            padding: 10px;
+            background-color: aliceblue;
+        }
+        header h1
+        {
+             background-color: azure;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Welcome  to my portfolio</h1>
+    <nav>
+        <a href="#">Personal Information</a>
+        <a href="#">Preferences</a>
+        <a href="#">Additinal <Data></Data></a>
+    </nav>
+    <form action="#" method="get">
+       <fieldset>
+           <legend>Personal Information</legend>
+           <label>Full Name:</label>
+           <input type="text" id="fname" name="fname" placeholder="Enter your Full Name" required/><br/>
+           <label>Email:</label>
+           <input type="Email" id="email" name="email" placeholder="Enter email@gmail.com" required/><br/>
+           <label>Password:</label>
+           <input type="password" id="name" name="password" required/><br/>
+           <label>DOB:</label>
+           <input type="date" id="dob" name="dob" placeholder="select your date of birth"/><br/>
+           <label>Website URL:</label>
+           <input type="url" id="website url" name="website url" placeholder="Enter website url"/><br/>
+       </fieldset>
+       <fieldset>
+        <legend>Preferences</legend>
+        <label>Select Gender:</label><br/>
+        <label>Male:</label>
+        <input type="radio" id="male" name="male"/>
+        <label>Female:</label>
+        <input type="radio" id="female" name="female"/><br/>
+        <label>Languages:</label><br/>
+        <label>Telugu</label>
+        <input type="checkbox" id="Languages" name="Languages"/><br/>
+        <label>English</label>
+        <input type="checkbox" id="Languages" name="Languages"/><br/>
+        <label>Hindi</label>
+        <input type="checkbox" id="Languages" name="Languages"/><br/>
+        <label>Select Country</label>
+        <select id="country">
+            <option value =" ">Select Country</option>
+            <option value="India">India</option>
+            <option value="Switzerland">Switzerland</option>
+            <option value="Japan">India</option>
+        </select><br/>
+        <label>My Information</label>
+        <textarea id="My Information" name="My Information" rows ="5" placeholder = " tell about yourself" required></textarea>
+
+       </fieldset>
+       <fieldset>
+          <legend> Additional Data</legend>
+          <label>Upload File: </label>
+          <input type="file" id="file" name="file" accept=".pdf/">
+          <div class ="buttons">
+            <input type="submit" id="b1" value="submit">
+            <input type ="reset"  id= "b2" value = "reset">
+            <input type="button" id = "b3" value="onclick" onclick="alert ('button was clicked')">
+          </div>
+       </fieldset>
+    </form>
+</body>
+</html>
